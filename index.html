@@ -3,27 +3,101 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>مفند الشبهات — دردشة التفنيد بالذكاء الاصطناعي</title>
+
+    <title>مفند الشبهات — تفنيد الشبهات بالدليل العقلي والنقلي من المصادر المعتمدة</title>
     <meta
       name="description"
-      content="منصة عربية للتفنيد العقلي والنقلي الموثق من مكتبة مدرسة الفقاهة ومكتبة الشيعة، والإلزام الدقيق من كتب أهل السنة في المكتبة الشاملة."
+      content="مفند الشبهات: منصة عربية تُجيب عن الشبهات المطروحة على المذهب الشيعي بالدليل العقلي والنقلي، مع الإلزام الدقيق من كتب أهل السنة، ونصوص حرفية موثقة من مكتبة مدرسة الفقاهة ومكتبة أهل البيت والمكتبة الشاملة."
     />
-    <meta property="og:title" content="مفند الشبهات — دردشة التفنيد بالذكاء الاصطناعي" />
+    <meta
+      name="keywords"
+      content="مفند الشبهات, الرد على الشبهات, شبهات شيعة, تفنيد الشبهات, مصادر معتمدة, المكتبة الشاملة, مكتبة مدرسة الفقاهة, مكتبة أهل البيت, عقائد"
+    />
+    <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+    <meta name="author" content="مفند الشبهات" />
+    <link rel="canonical" href="https://almufnid.vercel.app/" />
+
+    <!-- معاينة الرابط عند المشاركة -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="مفند الشبهات" />
+    <meta property="og:locale" content="ar_AR" />
+    <meta property="og:url" content="https://almufnid.vercel.app/" />
+    <meta property="og:title" content="مفند الشبهات — تفنيد الشبهات بالدليل العقلي والنقلي من المصادر" />
     <meta
       property="og:description"
-      content="التفنيد العقلي والنقلي الموثق من المصادر الأصلية وقلب الطاولة بالمراجع المعتمدة."
+      content="اطرح الشبهة، واحصل على تفنيد عقلي ونقلي موثق بالنصوص الحرفية، مع الإلزام من كتب المخالفين."
     />
-    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://almufnid.vercel.app/assets/aistudio/image_8b66ed52.png" />
+    <meta property="og:image:width" content="1920" />
+    <meta property="og:image:height" content="1080" />
+    <meta property="og:image:alt" content="واجهة مفند الشبهات" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="مفند الشبهات — تفنيد الشبهات بالدليل العقلي والنقلي" />
+    <meta
+      name="twitter:description"
+      content="اطرح الشبهة، واحصل على تفنيد موثق بالنصوص الحرفية من المصادر المعتمدة."
+    />
+    <meta name="twitter:image" content="https://almufnid.vercel.app/assets/aistudio/image_8b66ed52.png" />
+
+    <!-- أيقونة الموقع -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f3a2f'/%3E%3Ctext x='32' y='45' font-size='36' text-anchor='middle' fill='%23c9a227' font-family='serif'%3E%D9%85%3C/text%3E%3C/svg%3E"
+    />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Noto+Kufi+Arabic:wght@500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+
+    <!-- بيانات منظّمة لمحركات البحث -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://almufnid.vercel.app/#website",
+            "url": "https://almufnid.vercel.app/",
+            "name": "مفند الشبهات",
+            "alternateName": "Al-Mufnid",
+            "inLanguage": "ar",
+            "description": "منصة عربية للتفنيد العقلي والنقلي الموثق للشبهات، مع الإلزام من كتب المخالفين."
+          },
+          {
+            "@type": "WebApplication",
+            "name": "مفند الشبهات",
+            "url": "https://almufnid.vercel.app/",
+            "applicationCategory": "EducationalApplication",
+            "operatingSystem": "Web",
+            "inLanguage": "ar",
+            "isAccessibleForFree": true,
+            "description": "أداة تجيب عن الشبهات المطروحة على المذهب الشيعي بالدليل العقلي والنقلي، وتُلزم من كتب أهل السنة بنصوص حرفية موثقة."
+          }
+        ]
+      }
+    </script>
   </head>
   <body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-surface-variant selection:text-light-primary">
     <div id="root"></div>
+    <noscript>
+      <div style="max-width: 720px; margin: 40px auto; padding: 0 20px; font-family: Tahoma, Arial, sans-serif; line-height: 1.9;">
+        <h1>مفند الشبهات</h1>
+        <p>
+          منصة عربية للتفنيد العقلي والنقلي الموثق. تكتب الشبهة المطروحة على المذهب الشيعي، فتُبنى الإجابة على
+          مقدّمات منطقية واضحة، ثم تُدعَّم بنصوص حرفية من مكتبة مدرسة الفقاهة (ar.lib.eshia.ir) ومكتبة أهل البيت
+          (ablibrary.net)، ويُضاف إليها الإلزام من كتب أهل السنة في المكتبة الشاملة (shamela.ws) بذكر اسم الكتاب
+          والجزء والصفحة.
+        </p>
+        <p>
+          يفصل التطبيق بين تحرير الشبهة وكشف المغالطة، والسيف القرآني، والشواهد الشيعية، ثم قلب الطاولة بالقياس
+          المنطقي من المصادر السنية. هذه الصفحة تحتاج تشغيل JavaScript لتعمل الأداة تفاعلياً.
+        </p>
+        <p>المصادر المعتمدة: shamela.ws · ar.lib.eshia.ir · ablibrary.net</p>
+      </div>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
