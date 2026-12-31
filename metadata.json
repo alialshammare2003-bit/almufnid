@@ -1,0 +1,6 @@
+{
+  "name": "مفند الشبهات",
+  "description": "منصة دردشة عربية للتفنيد العقلي والنقلي الموثق من مكتبة مدرسة الفقاهة ومكتبة الشيعة والإلزام من كتب أهل السنة في المكتبة الشاملة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
