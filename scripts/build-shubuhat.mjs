@@ -30,7 +30,11 @@ function html({ title, desc, url, body, json }) {
 <meta property="og:type" content="article"><meta property="og:locale" content="ar_AR">
 <meta property="og:site_name" content="${e(site.name)}"><meta property="og:title" content="${e(title)}">
 <meta property="og:description" content="${e(desc)}"><meta property="og:url" content="${url}">
-<meta name="twitter:card" content="summary"><meta name="twitter:title" content="${e(title)}">
+<meta property="og:image" content="${site.baseUrl}/assets/aistudio/image_8b66ed52.png">
+<meta property="og:image:width" content="1920"><meta property="og:image:height" content="1080">
+<meta property="og:image:alt" content="${e(site.name)}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${e(title)}">
+<meta name="twitter:description" content="${e(desc)}"><meta name="twitter:image" content="${site.baseUrl}/assets/aistudio/image_8b66ed52.png">
 <style>${CSS}</style><script type="application/ld+json">${JSON.stringify(json)}</script></head><body>
 <header><div class="w"><a href="/">${e(site.name)}</a></div></header>
 <main class="w">${body}</main>
@@ -79,7 +83,7 @@ for (const it of items) {
 const idxUrl = `${site.baseUrl}/shubuha/`;
 const idxBody = `<p style="font-size:13px"><a href="/">الرئيسية</a> ← الشبهات</p><h1>فهرس الشبهات</h1>
 <p>كل شبهة في صفحة مستقلة: نصّها، تحريرها العقلي، مواضع الشواهد، ومواضع الإلزام.</p>
-${items.map(it => `<div class="c"><b><a href="/shubuha/${it.slug}/">${e(it.h1)}</a></b><p style="margin:6px 0 0;font-size:14px;color:#a9bdb4">${e(it.description)}</p></div>`).join('')}
+${items.map(it => `<div class="c"><h2 style="margin:0;font-size:18px"><a href="/shubuha/${it.slug}/">${e(it.h1)}</a></h2><p style="margin:6px 0 0;font-size:14px;color:#a9bdb4">${e(it.description)}</p></div>`).join('')}
 <a class="cta" href="/">افتح تطبيق التفنيد ←</a>`;
 const idxJson = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'فهرس الشبهات', inLanguage: 'ar', url: idxUrl, hasPart: items.map(it => ({ '@type': 'Article', headline: it.h1, url: `${site.baseUrl}/shubuha/${it.slug}/` })) };
 fs.writeFileSync(path.join(OUT, 'index.html'), html({ title: `فهرس الشبهات — ${site.name}`, desc: 'قائمة الشبهات المطروحة على المذهب الشيعي، كل واحدة في صفحة مستقلة مع تحريرها ومواضع الشواهد والإلزام من المصادر المعتمدة.', url: idxUrl, body: idxBody, json: idxJson }));
