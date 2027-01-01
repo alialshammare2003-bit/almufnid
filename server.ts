@@ -16,7 +16,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 const PORT = Number(process.env.PORT) || 3000;
-const PRIMARY_MODEL = 'gemini-3-flash-preview';
+const PRIMARY_MODEL = 'gemini-3.5-flash-lite';
 const ALLOWED_LIBRARY_HOSTS = new Set([
   'ar.lib.eshia.ir',
   'ablibrary.net',
